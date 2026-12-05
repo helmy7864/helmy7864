@@ -12,6 +12,11 @@
   <img src="https://img.shields.io/github/followers/helmy7864?label=Followers&style=flat&color=0e75b6" alt="followers" />
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/mohammed-helmy-b58a20135/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:helmy.elmalkh1963@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
 ---
 
 ### 👨‍💻 About me
