@@ -58,7 +58,7 @@
 
 | Project | What it does |
 |---|---|
-| **Nagaty.me** | AI agent that clones the voice and knowledge of Egyptian entrepreneur Mohamed Aboelnaga (Nagaty) |
+| **Nagaty.me** | AI agent that clones Egyptian entrepreneur Mohamed Aboelnaga (Nagaty) |
 | **Toyota AI Sales Assistant** | Chatbot over large knowledge bases that answers in text, voice and images |
 | **AI Trainer** | Lets students ask questions about their PDFs, videos and audio, and generates quizzes and presentations |
 | **AI Call Interviewer** | Runs phone interviews with candidates using speech-to-text and text-to-speech |
