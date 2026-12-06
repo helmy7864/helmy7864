@@ -74,7 +74,7 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| [Neural Network from Scratch](https://github.com/helmy7864/Neural-Network-implementation) | Fully connected network with backpropagation in NumPy; 98.6% test accuracy on Digits | Python, NumPy |
+| [Neural Network from Scratch](https://github.com/helmy7864/Neural-Network-implementation) | Object-oriented neural network with backpropagation in NumPy, tested on Iris and Digits | Python, NumPy |
 | [EEG Seizure Classifier](https://github.com/helmy7864/EEG_Classifier) | Detects seizures from EEG spectrograms with ResNet-50 features (CHB-MIT data) | MATLAB, deep learning |
 | [Hybrid Images](https://github.com/helmy7864/Hybrid-Images) | Image filtering from scratch and images that change with viewing distance | Python, OpenCV |
 | [U.S. Crime Data Analysis](https://github.com/helmy7864/Analyzing-U.S.-Crime-Data) | Victimization and recidivism analysis with hypothesis tests and regression | pandas, statsmodels |
